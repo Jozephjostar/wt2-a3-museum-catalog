@@ -1,4 +1,4 @@
-# Museum & Art Gallery Catalog — Assignment 2
+# Museum & Art Gallery Catalog — Assignment 
 
 **Student:** Nursultan Maratov (`253161`)  
 **Domain:** Museum and Art Gallery Catalog  
